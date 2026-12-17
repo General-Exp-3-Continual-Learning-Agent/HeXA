@@ -59,7 +59,7 @@ em { font-style: italic; }
    ================================================================= */
 
 .hero {
-  padding: 64px 0 32px;
+  padding: 64px 0 12px;
   text-align: center;
   background: radial-gradient(ellipse 55% 180px at 50% 0, rgba(59, 59, 152, 0.07), transparent);
 }
@@ -112,7 +112,7 @@ em { font-style: italic; }
 .affiliations {
   font-size: 14px;
   color: var(--text-soft);
-  margin-bottom: 8px;
+  margin-bottom: 26px;
 }
 .affiliations span {
   display: inline-block;
@@ -184,7 +184,7 @@ em { font-style: italic; }
    ================================================================= */
 
 .teaser {
-  padding: 24px 0 48px;
+  padding: 12px 0 48px;
 }
 .teaser figure {
   margin: 0;
